@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+
+# raw data, rebuilt corpora with review text, embeddings, and model weights stay local
+data/raw/*
+data/emb/*
+models/*
+data/processed/*
+!data/processed/c1s_features.parquet
+!data/processed/c2s_features.parquet
+!data/processed/c1_clusters.parquet
+!data/processed/c2_clusters.parquet
+logs/*
+!**/.gitkeep

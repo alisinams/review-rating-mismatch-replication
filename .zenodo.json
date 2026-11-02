@@ -1,0 +1,22 @@
+{
+  "title": "Replication package: Sentiment Instrument Error Shapes Estimated Review–Rating Mismatch in Mobile App Reviews",
+  "upload_type": "software",
+  "description": "<p>Code, prompts, model identifiers and settings, sampling frames, instrument outputs, and analysis results for the article \"Sentiment Instrument Error Shapes Estimated Review–Rating Mismatch in Mobile App Reviews\". Thirteen sentiment instruments (lexicons, fine-tuned encoders, in-house DeBERTa models, and open-weight large language models) were crossed with five operational definitions of review–rating mismatch on Google Play reviews. The package contains the scripts that regenerate every table and figure. Review texts of the 2026 Google Play collection are not redistributed; their identifiers and all instrument outputs are included. Code is released under the MIT license; instrument outputs, results, tables, and figures under CC BY 4.0.</p>",
+  "creators": [
+    {"name": "Bazargani, Mahdi", "affiliation": "Department of Computer Engineering, Zanjan Branch, Islamic Azad University, Zanjan, Iran"},
+    {"name": "Mousavi, Ali Sina", "affiliation": "Department of Computer Engineering, Zanjan Branch, Islamic Azad University, Zanjan, Iran"},
+    {"name": "Gharehbaghi, Farhad", "affiliation": "Department of Computer Engineering, Zanjan Branch, Islamic Azad University, Zanjan, Iran"}
+  ],
+  "keywords": [
+    "app store analysis",
+    "large language models",
+    "measurement validity",
+    "quantification",
+    "review-rating mismatch",
+    "sentiment analysis",
+    "software engineering"
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "version": "1.0.0"
+}

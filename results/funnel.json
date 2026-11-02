@@ -1,0 +1,99 @@
+{
+ "funnel": {
+  "C1": {
+   "corpus": "C1",
+   "steps": [
+    {
+     "step": "raw records",
+     "remaining": 200000,
+     "removed": null
+    },
+    {
+     "step": "non-empty text after cleaning",
+     "remaining": 200000,
+     "removed": 0
+    },
+    {
+     "step": "unique reviewId",
+     "remaining": 200000,
+     "removed": 0
+    },
+    {
+     "step": "English, >=3 words (corpus R)",
+     "remaining": 100542,
+     "removed": 99458
+    },
+    {
+     "step": "also unique content+score+app (corpus D)",
+     "remaining": 98826,
+     "removed": 1716
+    }
+   ]
+  },
+  "C2": {
+   "corpus": "C2",
+   "steps": [
+    {
+     "step": "raw records",
+     "remaining": 189191,
+     "removed": null
+    },
+    {
+     "step": "non-empty text after cleaning",
+     "remaining": 189191,
+     "removed": 0
+    },
+    {
+     "step": "unique reviewId",
+     "remaining": 189191,
+     "removed": 0
+    },
+    {
+     "step": "English, >=3 words (corpus R)",
+     "remaining": 106347,
+     "removed": 82844
+    },
+    {
+     "step": "also unique content+score+app (corpus D)",
+     "remaining": 104858,
+     "removed": 1489
+    }
+   ]
+  }
+ },
+ "sources": {
+  "C1": {
+   "file": "all_combined.csv",
+   "sha256": "d3da3d5d272926d5035429d7dffddba5a34fefc03b430f3dce3082b8d0a64ae6",
+   "rows": 200000
+  },
+  "C2": {
+   "apps": 39,
+   "rows": 189191,
+   "date_span": {
+    "from": "2012-04-20 00:58:26",
+    "to": "2026-09-21 07:02:06"
+   },
+   "collected": "2026-09-22T07:14:14.585332"
+  }
+ },
+ "aware": {
+  "sentences": 10973,
+  "reviews": 4137,
+  "apps": 18,
+  "opinion_sentences": 10195,
+  "fully_covered_reviews": 316
+ },
+ "covid": {
+  "rows": 33264,
+  "by_class": {
+   "positive": 15590,
+   "technical": 9496,
+   "negative": 8178
+  },
+  "by_split": {
+   "train": 22287,
+   "test": 10977
+  }
+ }
+}

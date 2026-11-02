@@ -1,0 +1,150 @@
+{
+ "twitter-roberta|c1s": {
+  "n": 30000,
+  "seconds": 16.8
+ },
+ "twitter-roberta|c2s": {
+  "n": 28628,
+  "seconds": 13.6
+ },
+ "twitter-roberta|aware_sent": {
+  "n": 10973,
+  "seconds": 4.8
+ },
+ "twitter-roberta|aware_rev": {
+  "n": 4137,
+  "seconds": 3.3
+ },
+ "twitter-roberta|covid": {
+  "n": 33264,
+  "seconds": 14.9
+ },
+ "twitter-roberta|c1": {
+  "n": 100542,
+  "seconds": 51.7
+ },
+ "twitter-roberta|c2": {
+  "n": 106347,
+  "seconds": 52.0
+ },
+ "distilbert-sst2|c1s": {
+  "n": 30000,
+  "seconds": 11.5
+ },
+ "distilbert-sst2|c2s": {
+  "n": 28628,
+  "seconds": 8.5
+ },
+ "distilbert-sst2|aware_sent": {
+  "n": 10973,
+  "seconds": 4.3
+ },
+ "distilbert-sst2|aware_rev": {
+  "n": 4137,
+  "seconds": 2.7
+ },
+ "distilbert-sst2|covid": {
+  "n": 33264,
+  "seconds": 11.0
+ },
+ "distilbert-sst2|c1": {
+  "n": 100542,
+  "seconds": 26.0
+ },
+ "distilbert-sst2|c2": {
+  "n": 106347,
+  "seconds": 18.4
+ },
+ "nlptown-5star|c1s": {
+  "n": 30000,
+  "seconds": 7.6
+ },
+ "nlptown-5star|c2s": {
+  "n": 28628,
+  "seconds": 7.1
+ },
+ "nlptown-5star|aware_sent": {
+  "n": 10973,
+  "seconds": 2.3
+ },
+ "nlptown-5star|aware_rev": {
+  "n": 4137,
+  "seconds": 2.7
+ },
+ "nlptown-5star|covid": {
+  "n": 33264,
+  "seconds": 10.8
+ },
+ "nlptown-5star|c1": {
+  "n": 100542,
+  "seconds": 32.3
+ },
+ "nlptown-5star|c2": {
+  "n": 106347,
+  "seconds": 30.2
+ },
+ "vader|c1s": {
+  "n": 10000,
+  "seconds": 0.8
+ },
+ "textblob|c1s": {
+  "n": 10000,
+  "seconds": 1.7
+ },
+ "siebert|c1s": {
+  "n": 30000,
+  "seconds": 93.8
+ },
+ "siebert|c2s": {
+  "n": 28628,
+  "seconds": 93.3
+ },
+ "siebert|aware_sent": {
+  "n": 10973,
+  "seconds": 24.9
+ },
+ "siebert|aware_rev": {
+  "n": 4137,
+  "seconds": 21.2
+ },
+ "siebert|covid": {
+  "n": 33264,
+  "seconds": 76.5
+ },
+ "siebert|c1": {
+  "n": 100542,
+  "seconds": 258.7
+ },
+ "siebert|c2": {
+  "n": 106347,
+  "seconds": 385.3
+ },
+ "hartmann-3c|c1s": {
+  "n": 30000,
+  "seconds": 118.4
+ },
+ "hartmann-3c|c2s": {
+  "n": 28628,
+  "seconds": 108.1
+ },
+ "hartmann-3c|aware_sent": {
+  "n": 10973,
+  "seconds": 32.2
+ },
+ "hartmann-3c|aware_rev": {
+  "n": 4137,
+  "seconds": 32.4
+ },
+ "hartmann-3c|covid": {
+  "n": 33264,
+  "seconds": 122.1
+ },
+ "hartmann-3c|c1": {
+  "n": 100542,
+  "seconds": 520.6
+ },
+ "hartmann-3c|c2": {
+  "n": 106347,
+  "seconds": 572.3
+ }
+}

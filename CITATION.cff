@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this replication package, please cite it as below."
+title: "Replication package: Sentiment Instrument Error Shapes Estimated Review–Rating Mismatch in Mobile App Reviews"
+type: software
+authors:
+  - family-names: Bazargani
+    given-names: Mahdi
+    affiliation: "Department of Computer Engineering, Zanjan Branch, Islamic Azad University, Zanjan, Iran"
+  - family-names: Mousavi
+    given-names: Ali Sina
+    affiliation: "Department of Computer Engineering, Zanjan Branch, Islamic Azad University, Zanjan, Iran"
+  - family-names: Gharehbaghi
+    given-names: Farhad
+    affiliation: "Department of Computer Engineering, Zanjan Branch, Islamic Azad University, Zanjan, Iran"
+version: 1.0.0
+date-released: 2026-11-02
+license: MIT
+keywords:
+  - app store analysis
+  - large language models
+  - measurement validity
+  - quantification
+  - review-rating mismatch
+  - sentiment analysis
+  - software engineering

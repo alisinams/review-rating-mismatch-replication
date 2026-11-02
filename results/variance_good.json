@@ -1,0 +1,50 @@
+{
+ "instruments": [
+  "distilbert-sst2",
+  "ft-aware",
+  "ft-rating",
+  "hartmann-3c",
+  "mistral-7b#P1",
+  "nlptown-5star",
+  "phi4-mini#P1",
+  "qwen3-8b#P1",
+  "siebert",
+  "twitter-roberta"
+ ],
+ "variance_c1s": {
+  "instrument": 0.32263143836520175,
+  "definition": 0.14927881236950905,
+  "app": 0.36964590895025623,
+  "instrument x definition": 0.09973156462657905,
+  "instrument x app": 0.04545523413034275,
+  "definition x app": 0.003179579648396279,
+  "Residual": 0.010077461909715004,
+  "_n_obs": 1000,
+  "_r2": 0.9899225380902849
+ },
+ "variance_rule_c1s": {
+  "instrument": 0.3992926028781659,
+  "app": 0.5193539338778145,
+  "Residual": 0.08135346324401949,
+  "_n_obs": 200,
+  "_r2": 0.9186465367559805
+ },
+ "variance_c2s": {
+  "instrument": 0.22764264511283364,
+  "definition": 0.07268131755581488,
+  "app": 0.5694838572709049,
+  "instrument x definition": 0.051668448168364675,
+  "instrument x app": 0.06081703550391727,
+  "definition x app": 0.004166813167755139,
+  "Residual": 0.01353988322040944,
+  "_n_obs": 1950,
+  "_r2": 0.9864601167795908
+ },
+ "variance_rule_c2s": {
+  "instrument": 0.21153220083272067,
+  "app": 0.709485001037655,
+  "Residual": 0.07898279812962443,
+  "_n_obs": 390,
+  "_r2": 0.9210172018703757
+ }
+}
