@@ -13,6 +13,8 @@ authors:
     given-names: Farhad
     affiliation: "Department of Computer Engineering, Zanjan Branch, Islamic Azad University, Zanjan, Iran"
 version: 1.0.0
+doi: 10.5281/zenodo.25157264
+repository-code: "https://github.com/alisinams/review-rating-mismatch-replication"
 date-released: 2026-11-02
 license: MIT
 keywords:

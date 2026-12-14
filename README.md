@@ -1,5 +1,7 @@
 # Replication package: Sentiment Instrument Error Shapes Estimated Review–Rating Mismatch in Mobile App Reviews
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25157264.svg)](https://doi.org/10.5281/zenodo.25157264)
+
 Mahdi Bazargani, Ali Sina Mousavi, and Farhad Gharehbaghi
 Department of Computer Engineering, Zanjan Branch, Islamic Azad University, Zanjan, Iran
 
@@ -77,4 +79,4 @@ Code: MIT (see `LICENSE`). Instrument outputs, results, tables, and figures: CC 
 
 ## Citation
 
-Please cite the article and this archive (see `CITATION.cff`).
+Please cite the article and the archived version of this package, https://doi.org/10.5281/zenodo.25157264 (see `CITATION.cff`).
